@@ -1,4 +1,4 @@
-Como assinar o Manifesto:
+**Como assinar o Manifesto:**
 
 
 **Opção 1**: Crie um Pull Request (PR) adicionando seu nome e sobrenome (ou nome social). 
@@ -8,5 +8,5 @@ Como assinar o Manifesto:
 - Ajuda: [Clique aqui para criar uma issue](https://github.com/inspiradanacomputacao/tecnologistas-contra-bolsonaro/issues)
 
 
-Como contribuir com o Manifesto: 
+**Como contribuir com o Manifesto:**
 - Crie um Pull Request (PR) adicionando suas sugestões de melhorias
